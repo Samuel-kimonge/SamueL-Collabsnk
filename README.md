@@ -1,232 +1,78 @@
-# 🚀 Samuel Kimonge
+<div align="center">
+
+<img src="assets/glass-profile.svg" alt="Samuel Kimonge — Machine Learning and AI Engineer" width="100%" />
+
+### Building AI applications that move from idea to deployment.
+
+**Machine Learning & AI Engineer** · Applied GenAI · RAG · Production-minded ML
+
+[![AgriSense AI](https://img.shields.io/badge/Explore-AgriSense%20AI-7CFFB2?style=for-the-badge&logo=streamlit&logoColor=07111F)](https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/)
+[![RAG Application](https://img.shields.io/badge/Explore-RAG%20Application-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)](https://frontend-olive-kappa-y9vv75dx7t.vercel.app/)
+[![Email](https://img.shields.io/badge/Contact-Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuelkimonge1@gmail.com)
+
+</div>
 
 ---
 
-# 🧠 About Me
+## About
 
-```python
-class SamuelKimonge:
+I build practical AI and machine learning solutions, with a focus on taking ideas beyond experimentation and making them accessible as deployed applications. My interests span applied machine learning, generative AI, retrieval-augmented generation, data science, and production-oriented engineering.
 
-    def __init__(self):
-        self.role = [
-            "Machine Learning Engineer",
-            "AI Engineer",
-            "Data Scientist",
-            "Software Developer"
-        ]
+I care about thoughtful problem framing, reliable data and evaluation, clear user experiences, and building systems that are useful in the real world.
 
-        self.interests = [
-            "Machine Learning",
-            "Deep Learning",
-            "Computer Vision",
-            "Natural Language Processing",
-            "Explainable AI",
-            "Quantitative Finance",
-            "Algorithmic Trading",
-            "MLOps"
-        ]
+## Deployed applications
 
-        self.current_focus = "Building Production AI Systems"
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌱 AgriSense AI</h3>
+      <p>An AI application focused on agriculture. Visit the live app to explore it.</p>
+      <a href="https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/">Open AgriSense AI →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 RAG Application</h3>
+      <p>A deployed application showcasing retrieval-augmented generation.</p>
+      <a href="https://frontend-olive-kappa-y9vv75dx7t.vercel.app/">Open the RAG application →</a>
+    </td>
+  </tr>
+</table>
 
-    def motto(self):
-        return "Learn → Build → Deploy → Improve"
-```
+## Areas of focus
 
----
+- **Machine learning:** classification, regression, feature engineering, model evaluation, and validation
+- **Generative AI:** retrieval-augmented generation and application development
+- **Deep learning:** neural networks, TensorFlow, and Keras
+- **Data science:** Python, pandas, NumPy, exploratory analysis, and visualization
+- **Responsible AI:** explainability, interpretation, and careful evaluation
+- **Deployment:** building and sharing usable AI applications
 
-# 📈 Career Progression
+## Tools & technologies
 
-| Domain               | Progress       |
-| -------------------- | -------------- |
-| Python Development   | ██████████ 95% |
-| Machine Learning     | █████████░ 90% |
-| Deep Learning        | ████████░░ 80% |
-| Data Science         | ████████░░ 80% |
-| Explainable AI       | ███████░░░ 70% |
-| Computer Vision      | ███████░░░ 70% |
-| NLP                  | ██████░░░░ 60% |
-| Docker & Deployment  | ██████░░░░ 60% |
-| MLOps                | █████░░░░░ 50% |
-| Quantitative Finance | ███████░░░ 70% |
-| Algorithmic Trading  | ███████░░░ 70% |
+<p>
+  <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Scikit--learn-0B1220?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-0B1220?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-0B1220?style=flat-square&logo=keras&logoColor=D00000" alt="Keras" />
+  <img src="https://img.shields.io/badge/Pandas-0B1220?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0B1220?style=flat-square&logo=numpy&logoColor=013243" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Streamlit-0B1220?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Vercel-0B1220?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
----
+## How I approach engineering
 
-# 🎯 Current Mission
+> Start with the problem. Build a clear baseline. Evaluate honestly. Ship thoughtfully. Improve with feedback.
 
-> Building intelligent trading systems powered by Machine Learning, Deep Learning, Market Structure Analysis, Risk Management, and Explainable AI.
+I aim to pair sound ML practice with maintainable implementation—making assumptions explicit, measuring outcomes, and keeping the end user in view.
 
----
+## Connect
 
-# ⚙️ Technology Arsenal
+- **Email:** [samuelkimonge1@gmail.com](mailto:samuelkimonge1@gmail.com)
+- **GitHub:** [@Samuel-kimonge](https://github.com/Samuel-kimonge)
+- **Live applications:** [AgriSense AI](https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/) · [RAG application](https://frontend-olive-kappa-y9vv75dx7t.vercel.app/)
 
-### Languages
+<div align="center">
 
-### AI & Machine Learning
+*Learn · Build · Deploy · Improve*
 
-* TensorFlow
-* Keras
-* Scikit-Learn
-* NumPy
-* Pandas
-* Matplotlib
-* Seaborn
-
-### Development Tools
-
----
-
-# 🤖 AI & Machine Learning Focus
-
-### Machine Learning
-
-✅ Classification
-
-✅ Regression
-
-✅ Clustering
-
-✅ Hyperparameter Tuning
-
-✅ Feature Engineering
-
-✅ Model Evaluation
-
-✅ Cross Validation
-
----
-
-### Deep Learning
-
-✅ Neural Networks
-
-✅ CNNs
-
-✅ Transfer Learning
-
-✅ TensorFlow
-
-✅ Keras
-
----
-
-### Explainable AI
-
-✅ SHAP
-
-✅ LIME
-
-✅ Feature Importance
-
-✅ Model Interpretation
-
----
-
-### Data Science
-
-✅ EDA
-
-✅ Data Cleaning
-
-✅ Statistical Analysis
-
-✅ Visualization
-
----
-
-# 📊 GitHub Analytics
-
----
-
-# 🔥 Contribution Streak
-
----
-
-# 📉 Learning Roadmap
-
-```text
-2024 ─────────────► Python & Data Science
-2025 ─────────────► Machine Learning
-2025 ─────────────► Deep Learning
-2026 ─────────────► Explainable AI
-2026 ─────────────► Quantitative Finance
-2026 ─────────────► Algorithmic Trading
-2027 ─────────────► MLOps & Cloud AI
-2027 ─────────────► Production AI Systems
-```
-
----
-
-# 🚀 Featured Projects
-
-### 📈 Trading Bot
-
-AI-powered algorithmic trading platform featuring:
-
-* Market Structure Analysis
-* Risk Management
-* Deep Learning Models
-* Explainable AI
-* Sentiment Analysis
-* Real-Time Monitoring
-
-### 🤖 Machine Learning Projects
-
-* Classification Systems
-* Regression Models
-* Clustering Solutions
-* Computer Vision Applications
-
-### 🧠 AI Research
-
-* Explainable AI
-* Deep Learning
-* Financial Prediction Models
-
----
-
-# 🌱 Currently Learning
-
-```yaml
-learning:
-  - Advanced Deep Learning
-  - Explainable AI
-  - Quantitative Finance
-  - MLOps
-  - Docker
-  - Cloud Deployment
-  - Production AI Systems
-```
-
----
-
-# 💡 Engineering Philosophy
-
-> "The goal is not simply to train models. The goal is to build intelligent systems that create measurable impact."
-
----
-
-# 🏆 2026 Goals
-
-* [ ] Build a production-grade trading bot
-* [ ] Master TensorFlow & Deep Learning
-* [ ] Deploy ML systems with Docker
-* [ ] Learn MLOps workflows
-* [ ] Contribute to Open Source
-* [ ] Develop advanced algorithmic trading strategies
-* [ ] Become a professional AI Engineer
-
----
-
-# 🌍 Connect With Me
-
-📧 Email: **[samuelkimonge1@gmail.com](mailto:samuelkimonge1@gmail.com)**
-
-🐙 GitHub: **https://github.com/Samuel-Collabsnk**
-
----
-
-### ⭐ Learn • Build • Deploy • Improve
-
-*"AI is not just about models. It's about solving meaningful problems through intelligent systems."*
-
+</div>
