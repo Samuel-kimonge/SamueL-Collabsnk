@@ -23,20 +23,17 @@ I care about thoughtful problem framing, reliable data and evaluation, clear use
 
 ## Deployed applications
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 AgriSense AI</h3>
-      <p>An AI application focused on agriculture. Visit the live app to explore it.</p>
-      <a href="https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/">Open AgriSense AI →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 RAG Application</h3>
-      <p>A deployed application showcasing retrieval-augmented generation.</p>
-      <a href="https://frontend-olive-kappa-y9vv75dx7t.vercel.app/">Open the RAG application →</a>
-    </td>
-  </tr>
-</table>
+### 🌱 AgriSense AI
+
+An AI application focused on agriculture. Visit the live app to explore it.
+
+[Open AgriSense AI →](https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/)
+
+### 🧠 RAG Application
+
+A deployed application showcasing retrieval-augmented generation.
+
+[Open the RAG application →](https://frontend-olive-kappa-y9vv75dx7t.vercel.app/)
 
 ## Areas of focus
 
