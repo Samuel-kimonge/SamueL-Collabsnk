@@ -9,6 +9,7 @@
 [![AgriSense AI](https://img.shields.io/badge/Explore-AgriSense%20AI-7CFFB2?style=for-the-badge&logo=streamlit&logoColor=07111F)](https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/)
 [![RAG Application](https://img.shields.io/badge/Explore-RAG%20Application-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)](https://frontend-olive-kappa-y9vv75dx7t.vercel.app/)
 [![Email](https://img.shields.io/badge/Contact-Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuelkimonge1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-kimonge)
 
 </div>
 
@@ -16,7 +17,7 @@
 
 ## About
 
-I build practical AI and machine learning solutions, with a focus on taking ideas beyond experimentation and making them accessible as deployed applications. My interests span applied machine learning, generative AI, retrieval-augmented generation, data science, and production-oriented engineering.
+I build practical AI and machine learning solutions, with a focus on taking ideas beyond experimentation and making them accessible as deployed applications. My interests span applied machine learning, generative AI, and building systems that are dependable beyond a notebook.
 
 I care about thoughtful problem framing, reliable data and evaluation, clear user experiences, and building systems that are useful in the real world.
 
@@ -69,6 +70,7 @@ I aim to pair sound ML practice with maintainable implementation—making assump
 
 - **Email:** [samuelkimonge1@gmail.com](mailto:samuelkimonge1@gmail.com)
 - **GitHub:** [@Samuel-kimonge](https://github.com/Samuel-kimonge)
+- **LinkedIn:** [Samuel Kimonge](https://www.linkedin.com/in/samuel-kimonge)
 - **Live applications:** [AgriSense AI](https://samuel-kimonge-agrisenseai-app-ub1pog.streamlit.app/) · [RAG application](https://frontend-olive-kappa-y9vv75dx7t.vercel.app/)
 
 <div align="center">
